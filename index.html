@@ -1,0 +1,610 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KFC Website</title>
+  <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+
+
+</head>
+
+<body>
+
+
+
+  <nav class="nav-bar  navbar  fixed-top ">
+    <div class="container-fluid">
+      <!-- CUSTOM  -->
+      <div class="nav">
+        <div class="nav2">
+          <button class="navbar-toggler " type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+            aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+            <span class="ri-menu-2-line navbar-icon "></span>
+          </button>
+          <a class="navbar-brand  fs-3 " href="#"><img src="images/KFC Logo.png" alt=""></a>
+          <div class="boxes">
+            <div class="box delivery ">
+              <img src="images/Delivery boy.png" alt="">
+              <h4>Delivery</h4>
+            </div>
+
+            <div class=" box pick-up ">
+              <img src="images/pick up.png" alt="">
+              <h4>pickup</h4>
+            </div>
+          </div>
+        </div>
+        <div class="login">
+          <img src="images/kfc.png" alt="">
+          <a href="#" class="login-btn">Login</a>
+        </div>
+      </div>
+
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <!-- <h5 class="offcanvas-title text-white" id="offcanvasNavbarLabel">Offcanvas</h5> -->
+          <div class="sidebar-box">
+            <div>
+              <a href="#" class="bar-login login-btn2  ">Login</a>
+            </div>
+            <!-- CUTOM TOGGEL BTN -->
+            <div class="sidebar-toggle">
+              <div class="toggele-parent">
+                <span class="mode">Day</span>
+                <span class="mode light">Night</span>
+              </div>
+            </div>
+          </div>
+          <!-- <button type="button text-white" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button> -->
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <Span class="nav_border"></Span>
+            <li class="nav-item">
+              <div class="nav-item-1">
+                <img src="images/nav-link-1.jpg" alt="">
+                <a class="nav-link active " aria-current="page" href="#">Store Locator</a>
+              </div>
+            </li>
+            <li class="nav-item">
+              <div class="nav-item-1">
+                <img src="img/nav-link-1.jpg" alt="">
+                <a class="nav-link active " aria-current="page" href="#">Store Locator</a>
+              </div>
+            </li>
+            <li class="nav-item">
+              <div class="nav-item-1">
+                <img src="img/nav-link-1.jpg" alt="">
+                <a class="nav-link active " aria-current="page" href="#">Store Locator</a>
+              </div>
+            </li>
+
+            <Span class="nav_border border2"></Span>
+            <div class="sidebar_navlink">
+              <a>About Us</a>
+              <a>FeedBack</a>
+              <a> Terms & Conditions</a>
+              <a>Privacy Policy</a>
+              <a>Contact Us</a>
+              <a>Mitao Bhook</a>
+              <a>Mitao Bhook-ScholarShip</a>
+              <a>Careers</a>
+
+
+            </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+
+
+
+  <section class="banner-section">
+    <!-- Swiper -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+  <div class="swiper-slide  "><img src="images/banner 1.jpg" alt=""></div>
+  <div class="swiper-slide "><img src="images/banner 2.jpg" alt=""></div>
+  <div class="swiper-slide "><img src="images/banner 3.jpg" alt=""></div>
+  <div class="swiper-slide img-fluid"><img src="images/banner 4.jpg" alt=""></div>
+  <div class="swiper-slide img-fluid"><img src="images/banner 5.jpg" alt=""></div>
+  <div class="swiper-slide img-fluid"><img src="images/banner 6.jpg" alt=""></div>
+      </div>
+      <div id="swiper-button-next-1" class="swiper-button-next"></div>
+      <div id="swiper-button-prev-1" class="swiper-button-prev"></div>
+    </div>
+
+    <div class="carousel-btn">
+      <a class="main-btn">reorder</a>
+    </div>
+
+
+  </section>
+
+
+  <!--  EXPLORE SECTION -->
+  <section class="explore-sec ">
+    <div class="container">
+      <h3>Explore menu</h3>
+
+      <!-- SLIDER 2 -->
+        <div class="swiper_cont">
+          <div class="container   ">
+
+          <!-- If we need navigation buttons -->
+          <div id="swiper-button-next-2" class="swiper-button-next"></div>
+          <div id="swiper-button-prev-2" class="swiper-button-prev"></div>
+          <!-- Slider main container -->
+
+            <div class="swiper mySwiper2">
+              <div class="swiper-wrapper">
+
+                <!-- Slides -->
+                <div class="swiper-slide expo_slide ">
+                  <div class="slider_text">
+
+                    <img src="images/sec-1.png" alt="">
+                    <p>Ala-Carte-&-Combos</p>
+
+                  </div>
+                </div>
+
+                <div class="swiper-slide expo_slide">
+                  <div class="slider_text">
+
+                    <img src="images/sec-2.png" alt="">
+                    <p>Promotion</p>
+
+                  </div>
+
+                </div>
+
+                <div class="swiper-slide expo_slide">
+                  <div class="slider_text">
+
+                    <img src="images/sec-3.png" alt="">
+                    <p>Signature Boxes</p>
+
+                  </div>
+                </div>
+
+                <div class="swiper-slide expo_slide">
+                  <div class="slider_text">
+
+                    <img src="images/sec-4.png" alt="">
+                    <p>Sharing- Boxes</p>
+
+                  </div>
+                </div>
+
+                <div class="swiper-slide expo_slide">
+                  <div class="slider_text">
+
+                    <img src="images/sec-5.png" alt="">
+                    <p>Sharing</p>
+
+                  </div>
+                </div>
+
+                <div class="swiper-slide expo_slide">
+                  <div class="slider_text">
+                    <img src="images/sec-6.png" alt="">
+                    <p>Snacks & Beverage</p>
+                  </div>
+                </div>
+
+                <div class="swiper-slide expo_slide">
+                  <div class="slider_text">
+                    <img src="images/sec-7.png" alt="">
+                    <p>Midnight (start at 12pm)</p>
+                  </div>
+                </div>
+
+              </div>
+
+
+
+
+            </div>
+          </div>
+        </div>
+
+
+
+        <div class="container">
+
+        <div class="expo-mobile-sec">
+
+          <div class="row">
+            <div class="col-4">
+              <div class="col-12 h-100 ">
+                <div class="expo_box ">
+                  <h6>Everyday Value</h6>
+                  <div class="img_box">
+
+                    <img src="images/sec-1.png" alt="">
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <div class="col-4 px-0">
+              <!-- <div class="row"> -->
+              <div class="col-12 ms-md-2 ms-sm-0">
+                <div class="expo_box h-50 ">
+                  <h6>Ala-Carte-&-Combos</h6>
+                  <div class="img_box">
+                    <img src="images/sec-2.png" alt="">
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 mt-2 ms-md-2 ms-sm-0">
+                <div class="expo_box h-50 ">
+                  <h6>Promotion</h6>
+                  <div class="img_box">
+                    <img src="images/sec-3.png" alt="">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-4 ">
+              <div class="col-12 ms-md-3 ms-sm-0">
+                <div class="expo_box h-50 ">
+                  <h6>Signature-Boxes</h6>
+                  <div class="img_box">
+
+                    <img src="images/sec-4.png" alt="">
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 mt-2  ms-md-3 ms-sm-0">
+                <div class="expo_box h-50 ">
+                  <h6>Sharing</h6>
+                  <div class="img_box">
+                    <img src="images/sec-1.png" alt="">
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+  </section>
+
+  <!-- BEST SELLER SEC -->
+  <section class="sell_section">
+    <div class="container">
+      <h3>BEST SELLERS</h3>
+
+         <!-- CARD 1 -->
+    <div class="container">
+
+          <div class="seller_container">
+          <div class="seller_box s-box">
+            <div class="lines_box">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+            <h5>Krunch Burger</h5>
+            <div class="card_ribbon">
+            <span class="ribbon">
+              <h5 class="mb-0 rps_title">Rs</h5>
+              <h6 class="mb-0 rps">290</h6>
+            </span>
+          </div>
+            <img src="images/seller-sec-1.png" alt="">
+
+          </div>
+         <!-- CARD 2 -->
+          <div class="seller_box s-box">
+            <div class="lines_box">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+            <h5>Krunch Combo</h5>
+            <div class="card_ribbon">
+              <span class="ribbon">
+                <h5 class="mb-0 rps_title">Rs</h5>
+                <h6 class="mb-0 rps">570</h6>
+              </span>
+            </div>
+
+            <img src="images/seller-sec-2.png" alt="">
+
+          </div>
+         <!-- CARD 3 -->
+          <div class="seller_box s-box">
+            <div class="lines_box">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+            <h5>Hot Wings Bucket</h5>
+            <div class="card_ribbon">
+              <span class="ribbon">
+                <h5 class="mb-0 rps_title">Rs</h5>
+                <h6 class="mb-0 rps">650</h6>
+              </span>
+            </div>
+
+            <img src="images/seller-sec-3.png" alt="">
+
+          </div>
+         <!-- CARD 4 -->
+          <div class="seller_box s-box">
+            <div class="lines_box">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+            <h5>Mighty Zinger</h5>
+            <div class="card_ribbon">
+              <span class="ribbon">
+                <h5 class="mb-0 rps_title">Rs</h5>
+                <h6 class="mb-0 rps">750</h6>
+              </span>
+            </div>
+
+            <img src="images/seller-sec-4.png" alt="">
+
+          </div>
+      </div>
+    </div>
+
+    </div>
+  </section>
+
+   <!-- TOP DEALS SEC -->
+   <section class="Deals_section">
+    <div class="container">
+      <h3>TOP DEALS</h3>
+
+         <!-- CARD 1 -->
+    <div class="container">
+
+          <div class="seller_container mb-5">
+          <div class="card seller_box">
+            <div class="lines_box">
+              <span></span>
+              <span></span>
+              <span></span>
+               <i class="ri-heart-line"></i>
+
+            </div>
+
+            <div class="img-menue">
+            <img class="card-img card-img-top " src="images/Deal 1.png" alt="">
+          </div>
+          <!-- CARD BODY -->
+        <div class="card-body p-0">
+          <h5 class="card-title">Twister Combo</h5>
+          <p class="card-text">Twister + 1 Regular fries + 1 Regular drink</p>
+          <h4 class="kfc_price ">Rs 690</h4>
+          <div class="price_btn">
+            <button> <i class="ri-add-line"></i>Add to bucket</button>
+          </div>
+          
+      </div>
+       
+        
+      </div>
+
+         <!-- CARD 2 -->
+         <div class="card seller_box">
+          <div class="lines_box">
+            <span></span>
+            <span></span>
+            <span></span>
+             <i class="ri-heart-line"></i>
+
+          </div>
+
+          <div class="img-menue">
+          <img class="card-img card-img-top " src="images/Deal 2.png" alt="">
+        </div>
+        <!-- CARD BODY -->
+      <div class="card-body p-0">
+        <h5 class="card-title">Zinger Stacker Combo</h5>
+        <p class="card-text">1 Zinger Stacker + 1 Regular fries + 1 Regular drink</p>
+        <h4 class="kfc_price ">Rs 920</h4>
+        <div class="price_btn">
+          <button> <i class="ri-add-line"></i>Add to bucket</button>
+        </div>
+        
+    </div>
+     
+      
+    </div>
+         <!-- CARD 3 -->
+         <div class="card seller_box">
+          <div class="lines_box">
+            <span></span>
+            <span></span>
+            <span></span>
+             <i class="ri-heart-line"></i>
+
+          </div>
+
+          <div class="img-menue">
+          <img class="card-img card-img-top " src="images/Deal 3.png" alt="">
+        </div>
+        <!-- CARD BODY -->
+      <div class="card-body p-0">
+        <h5 class="card-title">Crispy Duo Box</h5>
+        <p class="card-text">Turn up the fun with 5 pcs Hot & Crispy Chicken + 1 Large fries + 2 Regular drinks</p>
+        <h4 class="kfc_price ">Rs 690</h4>
+        <div class="price_btn">
+          <button> <i class="ri-add-line"></i>Add to bucket</button>
+        </div>
+        
+    </div>
+     
+      
+    </div>
+         <!-- CARD 4 -->
+         <div class="card seller_box">
+          <div class="lines_box">
+            <span></span>
+            <span></span>
+            <span></span>
+             <i class="ri-heart-line"></i>
+
+          </div>
+
+          <div class="img-menue">
+          <img class="card-img card-img-top  " src="images/Deal 4.png" alt="">
+        </div>
+        <!-- CARD BODY -->
+      <div class="card-body p-0">
+        <h5 class="card-title">Family Festival 3</h5>
+        <p class="card-text">An ultimate meal for the fam. It includes 4 Zinger burgers + 4 pieces Hot and Crispy Chicken + 2 Dinner rolls + 1.5 Liter drink</p>
+        <h4 class="kfc_price">Rs 690</h4>
+        <div class="price_btn">
+          <button> <i class="ri-add-line"></i>Add to bucket</button>
+        </div>
+    </div>
+    </div>
+      </div>
+    </div>
+    </div>
+  </section>
+        <!-- FOOTER IMG SECTION -->
+    <section class="footer-img-sec">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6 mt-5">
+         <img class="w-100 img_border" src="images/footer-img 1.png" alt="">
+          </div>
+
+          <div class="col-md-6 mt-5">
+         <img class="w-100 img_border" src="images/footer-img 2.png" alt="">
+          </div>
+        </div>
+
+        <!-- FOOTER IMG SECTION -->
+      <div class="container ">
+        <div class="row">
+          <div class="col-md-6 mt-5">
+         <img class="w-100 img_border" src="images/footer-img 3.jpg" alt="">
+          </div>
+
+          <div class="col-md-6 mt-5">
+      <div class="kfc_explore img_border">
+         <img class=" img_border" src="images/footer-img 4.png" alt="">
+         <h5>Adding 11 herbs and spices, Explore our menu and add items to your cart.</h5>
+        <a href="#"> <button>EXPLORE MENU</button></a>
+      </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    </section>
+
+    <!-- FOOTER -->
+     <footer>
+     <div class="kfc_footer">
+  <img class="kfc_logo" src="images/KFC Logo.png" alt="">
+      <div class="footer_line"></div>
+
+
+    <div class="social_icon">
+  <img src="images/youtube.png" alt="">
+    </div>
+    <div class="social_icon">
+      <img src="images/insta.png" alt="">
+    </div>
+
+      <div class="social_icon">
+  <img src="images/f.webp" alt="">
+    </div>
+
+     </div>
+
+     <div class="container">
+      <div class="row">
+        <!-- COL 1 -->
+        <div class="col-md-3">
+          <ul class="footer_info">
+            <li> <a href="#">About Us</a></li>
+            <li> <a href="#">Private Policy</a></li>
+            <li> <a href="#">Careers</a></li>
+            <li><a href="#">Javeria Mehmood BSCS-6B</a></li>
+            <li><a href="#">Submitted to: Ma'am Fatima Bashir</li></a>
+           </ul>
+        </div>
+
+        <!-- COL 2 -->
+         <div class="col-md-3">
+          <ul class="footer_info">
+            <li> <a href="#">Contact Us</a></li>
+            <li> <a href="#">Store Locator</a></li>
+            <li> <a href="#">Track Order</a></li>
+           </ul>
+        </div>
+        <!-- COL 3 -->
+        <div class="col-md-3">
+          <ul class="footer_info">
+            <li> <a href="#">Terms & Conditions</a></li>
+           </ul>
+        </div>
+        
+
+        <!-- COL 4 -->
+
+        <div class="col-md-3">
+        <div class="container">
+
+         <div class="footer_img ">
+          <img src="images/app_store.png" alt="">
+          <img src="images/google_play.png" alt="">
+        </div>
+
+         </div>
+        </div>
+      
+        <div class="col-12 ">
+          <div class="container">
+          <div class="footer_wrapper">
+            <h4>2025 JaveriaMehmood. All rights reserved</h4>
+
+            <div class="wrapper">
+              <h5>Powered by</h5>
+              <h6>Student @Bahria-University</h6>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+     </div>
+     </footer>
+
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,294 @@
+
+/* MEDIA QUERIES */
+@media(max-width:1380px){
+  #swiper-button-next-2{
+    right: 2rem;
+} 
+  #swiper-button-prev-2{
+   left: 2rem;
+  } 
+}
+@media(max-width:1200px){
+  #swiper-button-next-2{
+    right: 6rem;
+} 
+  #swiper-button-prev-2{
+   left: 6rem;
+  } 
+}
+@media(max-width:1112px){
+  #swiper-button-next-2{
+    right: 3rem;
+} 
+  #swiper-button-prev-2{
+   left: 3rem;
+  } 
+}
+@media(max-width:990px){
+  #swiper-button-next-2{
+    right: 6rem;
+} 
+  #swiper-button-prev-2{
+   left: 6rem;
+  } 
+}
+@media(max-width:850px){
+  #swiper-button-next-2{
+    right: 2rem;
+} 
+  #swiper-button-prev-2{
+   left: 2rem;
+  } 
+}
+  @media(max-width:768px){
+    .swiper_cont{
+      display: none;
+  
+    }
+    .expo-mobile-sec{
+      display: inline-block;
+    }
+  }
+  /* NAVBAR */
+  @media(max-width:800px){
+      .nav-bar{
+          /* height: 10rem; */
+          display: flex;
+          /* justify-content: flex-start; */
+          align-items: flex-start;
+          padding: 0 3rem;
+          width: 100%;
+          /* gap: 0; */
+      }
+      /* .banner-section{
+       position: relative;
+       top: 11rem;
+       width: 100%;
+    } */
+      .nav{
+          display: flex;
+          position: relative;
+       
+      justify-content: space-between;
+      width: max-content;
+      align-items: flex-start;
+      /* gap: 4rem; */
+      width: 100%;
+      }
+      .nav2{
+          display: flex;
+          /* gap: 1rem; */
+      }
+      .boxes{
+          gap: 1.5rem;
+          position: absolute;
+          top: 55%;
+          left: 20%;
+          justify-content: center;
+          /* margin-top: 2rem; */
+      width: max-content;
+      
+      }
+      .login{
+          flex-direction: column-reverse;
+      }
+      .login-btn {
+          padding: 0.8rem 1.8rem;
+         margin-top: 1rem;
+      } .login  img {
+          margin-top: 0;
+           width: 4.5rem;
+       } 
+      }
+  
+  @media(max-width:650px){
+    .nav-bar{
+      height: 5rem;
+      justify-content:flex-start;
+      align-items: flex-start;
+      padding: 0 2rem;
+      width: 100%;
+      gap: 2rem;
+  }
+      .login-btn  {
+         display: none;
+      } 
+      .login  img {
+          margin-top: 1rem;
+  
+       } 
+     
+      .nav-bar{
+          
+          height: 12rem;
+          
+          width: 100%;
+          gap: 2rem;
+      }
+      .boxes{
+          gap: 1.5rem;
+          position: absolute;
+          top: 80%;
+          left: 10%;
+          margin-top: 2rem;
+      width: 90%;
+      }
+      
+       .main-btn{
+          background-color: var(--text-red);
+          padding: 0.6rem 38%;
+          border-radius: 0.5rem;
+          outline: none;
+          font-size:1.6rem;text-transform: uppercase;
+          color: var(---text-white);
+      font-weight: 500;
+      font-family: var(--secondary-font);
+        }
+  }
+  
+   /* EXPOLORE SEC */
+  @media(max-width:470px){
+   
+    .expo_box{
+      width: 100%;
+      display: flex;
+      justify-content: center; 
+      align-items: center;
+      
+    }
+    
+   .explore-sec h3{
+    text-align: center;
+
+    font-size: 2.5rem;
+    padding-left: 1rem;
+   }
+   .explore-sec h3:before{
+    top: 2.7rem;
+   }
+ 
+  }
+
+  @media(max-width:768px){
+    .nav-bar{
+      height: 10.7rem;
+      justify-content:flex-start;
+      align-items: flex-start;
+      padding: 0 2rem;
+      width: 100%;
+      gap: 2rem;
+  }
+    /* BEST SELLER SEC */
+    .seller_box{
+  flex-basis: 28rem;
+  height:37rem;
+
+    }
+    /* TOP DEALS SEC */
+
+    .card.seller_box{
+      margin-bottom: 4.7rem;
+     flex-basis: 26rem;
+
+    }
+    .seller_box.card .price_btn {
+      position: absolute;
+      top: 38rem;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+ /* FOOTER IMG SECTION  */
+ .kfc_explore{
+ padding-bottom: 3rem;
+ padding-top: 3rem;
+ padding-inline: 10px;
+ aspect-ratio: 566 / 350;
+ 
+ }
+    .kfc_explore h5{
+      font-size: 1.5rem;
+    }
+    .kfc_explore button{
+      padding: 0.4rem 2rem;
+      font-size: 1.4rem;
+      
+    }
+   }
+
+   @media(max-width:500px){
+    .nav-bar{
+      height: 10.7rem;
+      justify-content:flex-start;
+      align-items: flex-start;
+      padding: 0 2rem;
+      width: 100%;
+      gap: 2rem;
+  }
+    /* BEST SELLER SEC */
+
+    .seller_box{
+
+  flex-basis: 23rem;
+    }
+    .seller_box img{
+      width: 100%;
+    }
+    
+    .s-box{
+      flex-basis: 23rem;
+      height: 35rem;
+    }
+    .s-box img{
+      padding-top:4rem;
+
+    }
+
+    /* TOP DEALS SEC */
+    .card.seller_box{
+      margin-bottom: 4.7rem;
+     flex-basis: 23rem;
+    }
+    .kfc_price{
+      /* margin-bottom: 2rem; */
+      font-size: 1.6rem;
+      padding:  3rem;
+         padding-top: 0;
+         /* padding-bottom: 6rem; */
+         min-height: 5rem;
+    }
+   
+    .seller_box.card p {
+      min-height: 4rem;
+  
+}
+
+.seller_box.card .price_btn {
+  position: absolute;
+  top: 35rem;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.footer_line{
+  width: 7rem;
+}
+   }
+
+   @media(max-width:992px){
+ /* FOOTER IMG SECTION  */
+    .kfc_explore h5{
+      font-size: 1.6rem;
+     padding: 0;
+      /* padding: 0 1rem; */
+    }
+
+    .kfc_explore img{
+      width: 17rem;
+    }
+
+    .kfc_explore button{
+      padding: 0.4rem 2rem;
+      font-size: 1.4rem;
+      
+    }
+   }
